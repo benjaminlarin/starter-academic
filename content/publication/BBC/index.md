@@ -3,11 +3,11 @@
 
 title: "Bubble-Driven Business Cycles"
 authors: [Benjamin Larin]
-date: '2020-10-06'
+date: '2026-10-01'
 doi: ""
 
 # Schedule page publish date (NOT publication's date).
-publishDate: 2020-10-06T11:24:58+02:00
+publishDate: 2026-10-01T12:00:00+02:00
 
 # Publication type.
 # Legend: 0 = Uncategorized; 1 = Conference paper; 2 = Journal article;
@@ -19,7 +19,7 @@ publication_types: ["3"]
 publication: ""
 publication_short: ""
 
-abstract: "Pronounced and persistent fluctuations in aggregate wealth and real activity - boom-bust episodes - have become more prevalent in recent history. In this paper, I provide a quantitative explanation for such boom-bust episodes based on rational bubbles. To this end, I set up an overlapping generations model with many generations, financial frictions, aggregate uncertainty, and rational bubbles. The calibrated model generates empirically plausible bubble-driven business cycles. I decompose the macroeconomic effect of rational bubbles into three different channels. The bubble increases output through the bubble-creation and liquidity channel, while the bubble decreases output through the crowding-out channel. I use the calibrated model to assess the relative strength of these three channels. The bubble-creation channel is necessary for plausible bubbles to exist because the liquidity channel is quantitatively small. I then apply the model to replicate the observed series of real output and aggregate wealth during the two recent US boom-bust episodes between 1990 and 2010. By decomposing the model-implied series for aggregate wealth into a fundamental and bubble component, I show that on average one-third of the deviations of aggregate wealth from its trend are due to dynamics in an aggregate bubble."
+abstract: "In many economies, long periods of steady growth in aggregate wealth are repeatedly interrupted by pronounced asset-price boom-bust episodes, and real activity typically moves with wealth in such episodes. I build a quantitative life-cycle model of rational bubbles that can be taken to the data at business-cycle frequency. At short horizons, bubble fluctuations transmit to output through a channel that differs from the canonical mechanisms of rational-bubble models: A positive bubble shock is a windfall to the entrepreneurs who hold the bubble on levered balance sheets. With a binding collateral constraint, their investment demand rises by a multiple of the windfall, and sticky prices translate the resulting increase in demand into output. The canonical crowding-out, liquidity, and bubble-creation channels matter mainly at longer horizons. I then use the model to jointly fit postwar US wealth, output, and inflation and decompose wealth fluctuations into bubble and fundamental components. In the model-based decomposition, the bubble component accounts for about three-fifths of the variation in postwar US wealth over five- and ten-year horizons. Most postwar recessions are not the result of bursting bubbles. The exception is the Great Recession, in which the bursting bubble accounts for about a quarter of the decline in output."
 
 # Summary. An optional shortened abstract.
 summary: ""
@@ -33,8 +33,6 @@ featured: false
 links:
 - name: Latest Version
   url: files/BBC.pdf
-- name: Slides
-  url: files/BBC_slides.pdf
 
 
 url_pdf:
