@@ -13,10 +13,10 @@ publishDate: 2020-10-06T11:24:54+02:00
 # Legend: 0 = Uncategorized; 1 = Conference paper; 2 = Journal article;
 # 3 = Preprint / Working Paper; 4 = Report; 5 = Book; 6 = Book section;
 # 7 = Thesis; 8 = Patent
-publication_types: ["3"]
+publication_types: ["2"]
 
 # Publication name and optional abbreviated publication name.
-publication: "*revise and resubmit at the* <ins>***Journal of Monetary Economics***</ins>"
+publication: "<ins>***Journal of Monetary Economics***</ins>, *conditionally accepted*"
 publication_short: ""
 
 abstract: "People often process numbers in simplified ways. One such simplification is left-digit bias, the tendency to give more weight to the leftmost digit of a number. We study whether this bias affects how households process inflation numbers when forming inflation expectations. Using cross-country data and a regression discontinuity design, we show that expectations jump when inflation crosses round-number thresholds, particularly multiples of five, but only when inflation is rising. A randomized controlled trial confirms these findings. Embedding the bias in a New Keynesian model reveals weaker initial but more persistent responses to a cost-push shock, requiring more persistent monetary policy.
@@ -25,7 +25,7 @@ abstract: "People often process numbers in simplified ways. One such simplificat
 # Summary. An optional shortened abstract.
 summary: ""
 
-tags: ["working_paper"]
+tags: ["publication"]
 categories: []
 featured: false
 
