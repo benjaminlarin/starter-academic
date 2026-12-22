@@ -1,4 +1,4 @@
-# No build step: Netlify publishes the files in this folder as they are.
+# No build step: Netlify publishes the folder "public" as it is.
 [build]
   command = "echo 'Static site, nothing to build'"
-  publish = "."
+  publish = "public"
